@@ -12,11 +12,15 @@ On Ubuntu:
 
     $ sudo apt install build-essential pkg-config cmake libsystemd-dev libxrandr-dev libxext-dev policykit-1 libpolkit-gobject-1-dev libjpeg-dev libusb-dev libwayland-dev libdrm-dev libddcutil-dev
 
+If `libddcutil-dev` is missing, you need to manually build and install it from source to support external monitors.
+
 On Fedora:
 
-    $ sudo dnf install @development-tools cmake systemd-devel libXrandr-devel libXext-devel polkit libjpeg-turbo-devel libusb-devel wayland-devel libdrm-devel
+    $ sudo dnf install @development-tools cmake systemd-devel libXrandr-devel libXext-devel polkit libjpeg-turbo-devel libusb-devel wayland-devel libdrm-devel ddcutil-lib
 
-Plus, you have to manually install [libmodule](https://github.com/FedeDP/libmodule) and [ddcutil](https://github.com/rockowitz/ddcutil) from sources.
+If `ddcutil-lib` is missing, you need to manually build and install it from source to support external monitors.
+
+Plus, you have to manually install [libmodule](https://github.com/FedeDP/libmodule) and, where missing [ddcutil](https://github.com/rockowitz/ddcutil) from sources.
 
 Then, to build clightd, you just need to issue a:
 
