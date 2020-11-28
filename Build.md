@@ -8,15 +8,17 @@
 ## Build instructions:
 
 Install needed dependencies;  
-On Ubuntu:
+**On Debian based distros:**
 
     $ sudo apt install build-essential pkg-config cmake libsystemd-dev libxrandr-dev libxext-dev policykit-1 libpolkit-gobject-1-dev libjpeg-dev libusb-dev libwayland-dev libdrm-dev libddcutil-dev
 
 If `libddcutil-dev` is missing, you need to manually build and install it from source to support external monitors.
 
-On Fedora:
+**On Fedora:**
 
     $ sudo dnf install @development-tools cmake systemd-devel libXrandr-devel libXext-devel polkit libjpeg-turbo-devel libusb-devel wayland-devel libdrm-devel ddcutil-lib
+
+-------
 
 If `ddcutil-lib` is missing, you need to manually build and install it from source to support external monitors.
 
