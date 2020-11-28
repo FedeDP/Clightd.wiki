@@ -25,7 +25,7 @@ allow init_t xauth_home_t:file { open read };
 allow init_t xserver_t:unix_stream_socket connectto;
 ```
 
-To actually import the .te (type enforcement) file, issue (thanks [@perceival](https://github.com/perceival) :
+To actually import the .te (type enforcement) file, issue (thanks [@perceival](https://github.com/perceival)) :
 ```
 checkmodule -M -m -o clightd.mod clightd.te
 semodule_package -o clightd.pp -m clightd.mod 
