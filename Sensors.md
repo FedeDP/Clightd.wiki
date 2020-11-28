@@ -21,7 +21,7 @@ Supported capture format are Greyscale, YUYV and MJPEG (V4L2_PIX_FMT_GREY, V4L2_
 To find out your camera supported formats, use:
 `v4l2-ctl --device /dev/video0 --list-formats`
 
-To test it right away, issue:
+To test it right away, issue:  
 `busctl call org.clightd.clightd /org/clightd/clightd/Sensor/Camera org.clightd.clightd.Sensor Capture "sis" "" 5 ""`
 
 ### ALS
@@ -30,7 +30,7 @@ Clightd should support any ALS device through udev. If you have an acpi-als devi
 `echo \\_SB.PCI0.LPCB.EC0.ALSC 0x1 > /proc/acpi/call`.   
 This call is needed at each reboot; thanks to u/bradbrad2x for its kind testing!
 
-To test it right away, issue:
+To test it right away, issue:  
 `busctl call org.clightd.clightd /org/clightd/clightd/Sensor/Als org.clightd.clightd.Sensor Capture "sis" "" 5 ""`
 
 ### YoctoLight
@@ -38,7 +38,7 @@ To test it right away, issue:
 Clightd does support [Yoctolight](http://www.yoctopuce.com/EN/products/usb-environmental-sensors/yocto-light-v3) devices through libusb.  
 Those are tiny usb als devices.
 
-To test it right away, issue:
+To test it right away, issue:  
 `busctl call org.clightd.clightd /org/clightd/clightd/Sensor/YoctoLight org.clightd.clightd.Sensor Capture "sis" "" 5 ""`
 
 ### Custom
@@ -52,7 +52,7 @@ Custom sensor behaviour depends upon "sysname" parameter:
 
 Note also that _/etc/clightd/sensors.d/_ is monitored for changes through [inotify](http://man7.org/linux/man-pages/man7/inotify.7.html), thus you can runtime-add a new custom sensor to the folder and a dbus signal will be emitted, and clightd will start using it from subsequent calls.
 
-To test it right away, issue:
+To test it right away, issue:  
 `busctl call org.clightd.clightd /org/clightd/clightd/Sensor/Custom org.clightd.clightd.Sensor Capture "sis" "" 5 ""`
 
 ## Settings String
