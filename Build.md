@@ -18,9 +18,9 @@ If `libddcutil-dev` is missing, you need to manually build and install it from s
 
     $ sudo dnf install @development-tools cmake systemd-devel libXrandr-devel libXext-devel polkit libjpeg-turbo-devel libusb-devel wayland-devel libdrm-devel ddcutil-lib
 
--------
-
 If `ddcutil-lib` is missing, you need to manually build and install it from source to support external monitors.
+
+-------
 
 Plus, you have to manually install [libmodule](https://github.com/FedeDP/libmodule) and, where missing [ddcutil](https://github.com/rockowitz/ddcutil) from sources.
 
