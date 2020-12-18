@@ -24,5 +24,5 @@ _On Wayland, Gamma smooth transitions are not supported._
 
 ### Drm
 
-* card (if empty, defaults to first drm device it finds)
+* card (if empty, defaults to first drm device it finds through udev)
 * unused
