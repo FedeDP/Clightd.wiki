@@ -21,5 +21,5 @@ The API is the same for any of those plugins; but first 2 input parameters ("ss"
 
 ### Fb
 
-* framebuffer device (if empty defaults to `/dev/fb0`)
+* framebuffer device (if empty defaults to first graphics device it finds)
 * unused
