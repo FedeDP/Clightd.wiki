@@ -23,5 +23,5 @@ The API is the same for any of those plugins; but first 2 input parameters ("ss"
 
 ### Drm
 
-* card (if empty, defaults to `/dev/dri/card0`)
+* card (if empty, defaults to first drm device it finds)
 * unused
