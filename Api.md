@@ -104,7 +104,7 @@ Be sure to check out also https://github.com/FedeDP/Clightd/wiki/Dpms.
 | Method | IN | IN values | OUT | OUT values | Polkit restricted | Xorg | Wayland | tty |
 |-|:-:|-|:-:|-|:-:|-|:-:|-|
 | Get | ss | <ul><li>env ID</li><li>env AUTH</li></ul> | i | <ul><li>Current dpms state</li></ul> | |✔ | ✔ | ✔ | 
-| Set | ssi | <ul><li>env ID</li><li>env AUTH</li><li>New dpms state</li></ul> | i | <ul><li>New setted dpms state</li></ul> | ✔ | ✔ | ✔ | ✔ |
+| Set | ssi | <ul><li>env ID</li><li>env AUTH</li><li>New dpms state</li></ul> | b | <ul><li>True if no error happens</li></ul> | ✔ | ✔ | ✔ | ✔ |
 
 ### Signals
 
