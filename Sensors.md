@@ -36,7 +36,8 @@ To test it right away, issue:
 ### YoctoLight
 
 Clightd does support [Yoctolight](http://www.yoctopuce.com/EN/products/usb-environmental-sensors/yocto-light-v3) devices through libusb.  
-Those are tiny usb als devices.
+Those are tiny usb als devices.  
+**I am in no way affiliated to this project**; i just bought one some time ago to experiment with it and then added support for it.  
 
 To test it right away, issue:  
 `busctl call org.clightd.clightd /org/clightd/clightd/Sensor/YoctoLight org.clightd.clightd.Sensor Capture "sis" "" 5 ""`
