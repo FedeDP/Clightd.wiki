@@ -12,6 +12,7 @@ Welcome to the Clightd wiki!
     * [/org/clightd/clightd/Idle](https://github.com/FedeDP/Clightd/wiki/Api#orgclightdclightdidle)
     * [/org/clightd/clightd/Idle/ClientX](https://github.com/FedeDP/Clightd/wiki/Api#orgclightdclightdidleclientx)
     * [/org/clightd/clightd/Screen](https://github.com/FedeDP/Clightd/wiki/Api#orgclightdclightdscreen)
+    * [/org/clightd/clightd/KbdBacklight](https://github.com/FedeDP/Clightd/wiki/Api#orgclightdclightdkbdbacklight)
 5. [Sensors](https://github.com/FedeDP/Clightd/wiki/Sensors)
 6. [Gamma](https://github.com/FedeDP/Clightd/wiki/Gamma)
 7. [Dpms](https://github.com/FedeDP/Clightd/wiki/Dpms)
