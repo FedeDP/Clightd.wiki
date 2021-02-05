@@ -158,3 +158,39 @@ Be sure to check out also https://github.com/FedeDP/Clightd/wiki/Screen.
 | Method | IN | IN values | OUT | OUT values | Polkit restricted | Xorg | Wayland | tty |
 |-|:-:|-|:-:|-|:-:|-|:-:|-|
 | GetEmittedBrightness | ss | <ul><li>env ID</li><li>env AUTH</li></ul> | d | <ul><li>Current screen-emitted brightness, in pct</li></ul> | | ✔ | ✔ | ✔ |
+
+## /org/clightd/clightd/KbdBacklight
+
+KbdBacklight module offers an easy way to set keyboards backlight and stop timeout on all available keyboards.
+
+### Methods
+
+| Method | IN | IN values | OUT | OUT values | Polkit restricted | Xorg | Wayland | tty |
+|-|:-:|-|:-:|-|:-:|-|:-:|-|
+| Set | d | <ul><li>New keyboard backlight in pct</li></ul> | b | <ul><li>True if no error happens</li></ul> | ✔ | ✔ | ✔ | ✔ |
+| SetTimeout | i | <ul><li>New keyboard timeout in seconds</li></ul> | b | <ul><li>True if no error happens</li></ul> | ✔ | ✔ | ✔ | ✔ |
+
+### Signals
+
+| Sig | OUT | OUT values |
+|-|:-:|-|
+| Changed | sd | <ul><li>Keyboard backlight sysname</li><li>New backlight value</li></ul> |
+
+## /org/clightd/clightd/KbdBacklight/$kbd_backlight
+
+KbdBacklight object paths offer an easy way to set and retrieve keyboard backlight and stop timeout on specific keyboard.
+
+### Methods
+
+| Method | IN | IN values | OUT | OUT values | Polkit restricted | Xorg | Wayland | tty |
+|-|:-:|-|:-:|-|:-:|-|:-:|-|
+| Set | d | <ul><li>New keyboard backlight in pct</li></ul> | b | <ul><li>True if no error happens</li></ul> | ✔ | ✔ | ✔ | ✔ |
+| Get | | | d | <ul><li>Keyboard backlight in pct</li></ul> | | ✔ | ✔ | ✔ |
+| SetTimeout | i | <ul><li>New keyboard timeout in seconds</li></ul> | b | <ul><li>True if no error happens</li></ul> | ✔ | ✔ | ✔ | ✔ |
+| Get | | | i | <ul><li>Keyboard timeout in seconds</li></ul> | | ✔ | ✔ | ✔ |
+
+### Signals
+
+| Sig | OUT | OUT values |
+|-|:-:|-|
+| Changed | d | <ul><li>New backlight value</li></ul> |
