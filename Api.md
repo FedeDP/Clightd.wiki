@@ -122,8 +122,8 @@ Note that caller is validated against desired client, ie: if you created Client0
 
 | Method | IN | IN values | OUT | OUT values | Polkit restricted | Xorg | Wayland | tty |
 |-|:-:|-|:-:|-|:-:|-|:-:|-|
-| GetClient | | | o | <ul><li>New Idle client's object path</li></ul> | | ✔ | ✔ | ✔ |
-| DestroyClient | o | <ul><li>Client's to be destroyed</li></ul> | | | | ✔ | ✔ | ✔ |
+| GetClient | | | o | <ul><li>New Idle client's object path</li></ul> | ✔ | ✔ | ✔ | ✔ |
+| DestroyClient | o | <ul><li>Client's to be destroyed</li></ul> | | | ✔ | ✔ | ✔ | ✔ |
 
 ## /org/clightd/clightd/Idle/ClientX
 
