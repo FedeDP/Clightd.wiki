@@ -22,7 +22,10 @@ To find out your camera supported formats, use:
 `v4l2-ctl --device /dev/video0 --list-formats`
 
 To test it right away, issue:  
-`busctl call org.clightd.clightd /org/clightd/clightd/Sensor/Camera org.clightd.clightd.Sensor Capture "sis" "" 5 ""`
+`busctl call org.clightd.clightd /org/clightd/clightd/Sensor/Camera org.clightd.clightd.Sensor Capture "sis" "" 5 ""`  
+
+Note that Clightd forces a well-known initial camera settings that corresponds to webcam default values.  
+Users can override these settings through https://github.com/FedeDP/Clightd/wiki/Sensors#camera-1.
 
 ### ALS
 
