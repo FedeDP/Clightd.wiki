@@ -117,13 +117,14 @@ Be sure to check out also https://github.com/FedeDP/Clightd/wiki/Dpms.
 Idle interface is "client" based: you request a new Idle client, set required Client's properties, and then start it. 
 When you are finished, you can stop it and destroy it.  
 Note that caller is validated against desired client, ie: if you created Client0, you can only call methods and set properties on Client0. If you try on Client1, you will receive EPERM error.  
+Only GetClient requires polkit auth because other calls are already restricted to dbus sender.  
 
 ### Methods
 
 | Method | IN | IN values | OUT | OUT values | Polkit restricted | Xorg | Wayland | tty |
 |-|:-:|-|:-:|-|:-:|-|:-:|-|
 | GetClient | | | o | <ul><li>New Idle client's object path</li></ul> | ✔ | ✔ | ✔ | ✔ |
-| DestroyClient | o | <ul><li>Client's to be destroyed</li></ul> | | | ✔ | ✔ | ✔ | ✔ |
+| DestroyClient | o | <ul><li>Client's to be destroyed</li></ul> | | | | ✔ | ✔ | ✔ |
 
 ## /org/clightd/clightd/Idle/ClientX
 
