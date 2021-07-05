@@ -71,13 +71,9 @@ Example: "10094849=1,10094850=166" means "V4L2_CID_EXPOSURE_AUTO=V4L2_EXPOSURE_M
 
 ### ALS/YoctoLight
 
-Three options are made available: "i", "m", "M".
+Only one option is available: "i".
 
 * "i" -> interval used by Clightd for polling sensor. It defaults to 20ms and it is the time Clightd waits before each sequential sensor reading (eg: when capturing 5 frames, it will sleep 20ms between each captured frame).
-* "m" -> minimum value threshold for sensor readings: if sensor reading is below this threshold, it will be set to this value.
-* "M" -> maximum value threshold for sensor readings: if sensor reading is above this threshold, it will be set to this value.
-
-Note that "m" and "M" affects returned percentages (valued as `read_value / maximum`, and read_value is bounded to minimum and maximum values).
 
 ### Custom
 
