@@ -168,7 +168,9 @@ KbdBacklight module offers an easy way to set keyboards backlight and stop timeo
 
 | Method | IN | IN values | OUT | OUT values | Polkit restricted | Xorg | Wayland | tty |
 |-|:-:|-|:-:|-|:-:|-|:-:|-|
+| Get | | | a(sd) | <ul><li>Array of keyboard backlight id and pct</li></ul> | | ✔ | ✔ | ✔ |
 | Set | d | <ul><li>New keyboard backlight in pct</li></ul> | b | <ul><li>True if no error happens</li></ul> | ✔ | ✔ | ✔ | ✔ |
+| GetTimeout | | | a(si) | <ul><li>Array of keyboard backlight id and timeout in seconds</li></ul> | | ✔ | ✔ | ✔ |
 | SetTimeout | i | <ul><li>New keyboard timeout in seconds</li></ul> | b | <ul><li>True if no error happens</li></ul> | ✔ | ✔ | ✔ | ✔ |
 
 ### Signals
