@@ -188,7 +188,7 @@ KbdBacklight object paths offer an easy way to set and retrieve keyboard backlig
 | Set | d | <ul><li>New keyboard backlight in pct</li></ul> | b | <ul><li>True if no error happens</li></ul> | ✔ | ✔ | ✔ | ✔ |
 | Get | | | d | <ul><li>Keyboard backlight in pct</li></ul> | | ✔ | ✔ | ✔ |
 | SetTimeout | i | <ul><li>New keyboard timeout in seconds</li></ul> | b | <ul><li>True if no error happens</li></ul> | ✔ | ✔ | ✔ | ✔ |
-| Get | | | i | <ul><li>Keyboard timeout in seconds</li></ul> | | ✔ | ✔ | ✔ |
+| GetTimeout | | | i | <ul><li>Keyboard timeout in seconds</li></ul> | | ✔ | ✔ | ✔ |
 
 ### Signals
 
