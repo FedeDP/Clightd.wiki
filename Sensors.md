@@ -69,6 +69,10 @@ A and C are v4l2 operation ids, and b and d are their desired values.
 Operation ids are taken from <linux/v4l2-controls.h>.
 Example: "10094849=1,10094850=166" means "V4L2_CID_EXPOSURE_AUTO=V4L2_EXPOSURE_MANUAL,V4L2_CID_EXPOSURE_ABSOLUTE=166".
 
+Moreover, since Clightd 5.5, users are able to specify a cropping area, using `x=$startPct-$endPct,y=$startPct-$endPct`, eg:
+`x=0.4-0.6,y=0.2-0.8` to capture 30% of central width, and 70% of central height.  
+Basically, Clightd tries to use v4l2 [selection](https://www.kernel.org/doc/html/v4.12/media/uapi/v4l/vidioc-g-selection.html) or [crop](https://www.kernel.org/doc/html/v4.14/media/uapi/v4l/crop.html) APIs, if available; where those are not available, it will fallback at manually skipping pixels.
+
 ### ALS/YoctoLight
 
 Only one option is available: "i".
