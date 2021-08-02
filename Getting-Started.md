@@ -44,5 +44,5 @@ As of today, it is a generic DBus interface that is in no way uniquely linked to
 * polkit
 
 ## Cmdline parameters
-Clightd supports 2 cmdline parameters:
+Clightd supports a single cmdline parameter:
 * -v/--version -> prints clightd version and leaves
