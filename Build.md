@@ -18,6 +18,11 @@ If `libddcutil-dev` is missing, you need to manually build and install it from s
 
     $ sudo dnf install @development-tools cmake systemd-devel libXrandr-devel libXext-devel polkit libjpeg-turbo-devel libusb-devel wayland-devel libdrm-devel ddcutil-lib
 
+On **OpenSuse**:
+
+    $ sudo zypper install --type pattern devel_basis
+    $ sudo zypper install cmake systemd-devel libXrandr-devel libXext-devel polkit libjpeg-turbo-devel libusb-1_0-devel wayland-devel libdrm-devel libddcutil3
+
 If `ddcutil-lib` is missing, you need to manually build and install it from source to support external monitors.
 
 -------
