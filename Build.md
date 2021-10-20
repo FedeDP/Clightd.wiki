@@ -50,18 +50,18 @@
 Install needed dependencies;  
 **On Debian based distros:**
 
-    $ sudo apt install build-essential pkg-config cmake libsystemd-dev libxrandr-dev libxext-dev policykit-1 libpolkit-gobject-1-dev libjpeg-dev libusb-dev libwayland-dev libdrm-dev libddcutil-dev
+    $ sudo apt install build-essential pkg-config cmake libsystemd-dev libxrandr-dev libxext-dev policykit-1 libpolkit-gobject-1-dev libjpeg-dev libusb-dev libwayland-dev libdrm-dev libddcutil-dev libdbus-1-dev
 
 If `libddcutil-dev` is missing, you need to manually build and install it from source to support external monitors.
 
 **On Fedora:**
 
-    $ sudo dnf install @development-tools cmake systemd-devel libXrandr-devel libXext-devel polkit libjpeg-turbo-devel libusb-devel wayland-devel libdrm-devel ddcutil-lib
+    $ sudo dnf install @development-tools cmake systemd-devel libXrandr-devel libXext-devel polkit-devel libjpeg-turbo-devel libusb-devel wayland-devel libdrm-devel ddcutil-lib dbus-devel
 
 On **OpenSuse**:
 
     $ sudo zypper install --type pattern devel_basis
-    $ sudo zypper install cmake systemd-devel libXrandr-devel libXext-devel polkit libjpeg-turbo-devel libusb-1_0-devel wayland-devel libdrm-devel libddcutil3
+    $ sudo zypper install cmake systemd-devel libXrandr-devel libXext-devel polkit-devel libjpeg-turbo-devel libusb-1_0-devel wayland-devel libdrm-devel libddcutil3 dbus-1-devel
 
 If `ddcutil-lib` is missing, you need to manually build and install it from source to support external monitors.
 
