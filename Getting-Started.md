@@ -11,7 +11,6 @@ As of today, it is a generic DBus interface that is in no way uniquely linked to
 * libudev or libeudev (libudev.h)
 * [libmodule >= 5.0.0](https://github.com/FedeDP/libmodule) (module/module_easy.h, module/modules_easy.h, module/map.h)
 * libjpeg-turbo (jpeglib.h)
-* libusb (libusb.h)
 * polkit-gobject-1
 * cmake >= 3.5
 * gcc or clang
@@ -38,6 +37,9 @@ As of today, it is a generic DBus interface that is in no way uniquely linked to
 
 ### Needed only if built with ddcutil support:
 * ddcutil >= 0.9.5 (ddcutil_c_api.h)
+
+### Needed only if built with Yoctolight sensor support:
+* libusb (libusb.h)
 
 ## Runtime deps:
 * shared objects from build libraries
