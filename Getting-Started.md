@@ -12,6 +12,7 @@ As of today, it is a generic DBus interface that is in no way uniquely linked to
 * [libmodule >= 5.0.0](https://github.com/FedeDP/libmodule) (module/module_easy.h, module/modules_easy.h, module/map.h)
 * libjpeg-turbo (jpeglib.h)
 * polkit-gobject-1
+* dbus-1 (needed to let pkg-config find SESSION_BUS_DIR variable)
 * cmake >= 3.5
 * gcc or clang
 * pkg-config
