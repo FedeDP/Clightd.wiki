@@ -22,5 +22,6 @@ Shipped [clightd systemd unit](https://github.com/FedeDP/Clightd/blob/master/Scr
 ### Monitor hotplug
 
 Since ddcutil [1.2.0](https://github.com/rockowitz/ddcutil/releases/tag/v1.2.0), support for reloading monitor list has been added.  
-Clightd 5.5 makes use of this feature to poll every 30seconds for newly added/removed external monitors, thus gaining the support for monitor hotplug (even if not in real time).  
-To allow users to compile with older versions of ddcutil, the feature is only built if ddcutil at least version 1.2.0 is detected.
+Clightd 5.5 makes use of this feature to poll for newly added/removed external monitors, thus gaining the support for monitor hotplug.  
+To allow users to compile with older versions of ddcutil, the feature is only built if ddcutil at least version 1.2.0 is detected.  
+Note that ddcutil 1.2.0 has some memleaks in regards to monitor reloading. These will be fixed in ddcutil 1.2.1.
