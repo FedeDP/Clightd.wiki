@@ -10,6 +10,8 @@ Clightd offers a bus interface at org.clightd.clightd that is splitted into vari
 
 ## /org/clightd/clightd/Backlight
 
+Note that this is the old version of the Backlight API, that now just acts as a router for the new [Backlight2](https://github.com/FedeDP/Clightd/wiki/Api#orgclightdclightdbacklight2) API.
+
 ### Methods
 
 *Backlight Smooth struct*:  
