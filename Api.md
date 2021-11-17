@@ -54,7 +54,7 @@ VCP version:         2.1
 
 ## /org/clightd/clightd/Backlight2
 
-New version for Backlight interface; it has a main object path that acts as router to any screen (both internal and external) it found, and each screen has its own object path.  
+New version for Backlight interface; it has a main object path that acts as router to any screen (both internal and external) it found; moreover each screen has its own object path.  
 
 ### Methods
 
