@@ -6,6 +6,7 @@ Welcome to the Clightd wiki!
 4. [Bus Api](https://github.com/FedeDP/Clightd/wiki/Api)
     * [/org/clightd/clightd](https://github.com/FedeDP/Clightd/wiki/Api#orgclightdclightd)
     * [/org/clightd/clightd/Backlight](https://github.com/FedeDP/Clightd/wiki/Api#orgclightdclightdbacklight)
+    * [/org/clightd/clightd/Backlight2](https://github.com/FedeDP/Clightd/wiki/Api#orgclightdclightdbacklight2)
     * [/org/clightd/clightd/Gamma](https://github.com/FedeDP/Clightd/wiki/Api#orgclightdclightdgamma)
     * [/org/clightd/clightd/Sensor](https://github.com/FedeDP/Clightd/wiki/Api#orgclightdclightdsensor)
     * [/org/clightd/clightd/Dpms](https://github.com/FedeDP/Clightd/wiki/Api#orgclightdclightddpms)
