@@ -50,6 +50,38 @@ VCP version:         2.1
 |-|:-:|-|
 | Changed | sd | <ul><li>Backlight interface</li><li>New backlight level</li></ul> |
 
+## /org/clightd/clightd/Backlight2
+
+New version for Backlight interface; it has a main object path that acts as router to any screen (both internal and external) it found, and each screen has its own object path.  
+
+### Methods
+
+*Backlight2 Smooth struct*:  
+* d -> smooth step (eg: 0.02, 0 to disable smoothing)
+* u -> smooth timeout: timeout for smoothing in ms (0 to disable smoothing)
+
+| Method | IN | IN values | OUT | OUT values | Polkit restricted | Xorg | Wayland | tty |
+|-|:-:|-|:-:|-|:-:|-|:-:|-|
+| Get | | | a(sd) | <ul><li>Array of struct with serialNumber and current backlight pct for each screen</li></ul> | | ✔ | ✔ | ✔ |
+| Set | d(du) | <ul><li>Target pct</li><li>Backlight2 Smooth struct</li></ul> | | | ✔ | ✔ | ✔ | ✔ |
+| Raise | d(du) | <ul><li>Relative to current backlight pct target pct</li><li>Backlight2 Smooth struct</li></ul> | | | ✔ | ✔ | ✔ | ✔ |
+| Lower | d(du) | <ul><li>Relative to current backlight pct target pct</li><li>Backlight2 Smooth struct</li></ul> | | | ✔ | ✔ | ✔ | ✔ |
+
+### Signals
+
+| Sig | OUT | OUT values |
+|-|:-:|-|
+| Changed | sd | <ul><li>Backlight interface</li><li>New backlight level</li></ul> |
+
+Each screen API implements same interface described above, plus it exposes 2 properties:
+
+### Properties
+
+| Prop | OUT | OUT values | Writable | Const |
+|-|:-:|-|:-:|-|
+| Max | i | <ul><li>Max backlight level</li></ul> | | ✔ |
+| Internal | b | <ul><li>True if internal screen, false otherwise</li></ul> | | ✔ |
+
 ## /org/clightd/clightd/[Gamma](https://github.com/FedeDP/Clightd/wiki/Gamma) 
 
 ### Methods
