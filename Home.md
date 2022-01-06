@@ -20,5 +20,6 @@ Welcome to the Clightd wiki!
 7. [Dpms](https://github.com/FedeDP/Clightd/wiki/Dpms)
 8. [Screen](https://github.com/FedeDP/Clightd/wiki/Screen)
 9. [DDCUtil](https://github.com/FedeDP/Clightd/wiki/Ddcutil)
-10. [Polkit](https://github.com/FedeDP/Clightd/wiki/Polkit-Support)
-11. [SELinux](https://github.com/FedeDP/Clightd/wiki/SELinux)
+10. [Pipewire](https://github.com/FedeDP/Clightd/wiki/Pipewire)
+11. [Polkit](https://github.com/FedeDP/Clightd/wiki/Polkit-Support)
+12. [SELinux](https://github.com/FedeDP/Clightd/wiki/SELinux)
