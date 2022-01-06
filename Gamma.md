@@ -11,13 +11,13 @@ The API is the same for any of those plugins; but first 2 input parameters ("ss"
 
 ### Xorg
 
-* $DISPLAY
-* $XAUTHORITY
+* $DISPLAY (defaults to ":0")
+* $XAUTHORITY (defaults to caller "$HOME/.Xauthority")
 
 ### Wl
 
-* $WAYLAND_DISPLAY
-* $XDG_RUNTIME_DIR
+* $WAYLAND_DISPLAY (defaults to "wayland-0")
+* $XDG_RUNTIME_DIR (defaults to caller "/run/user/$uid")
 
 _On Wayland, Gamma smooth transitions are not supported._  
 **Support on wayland requires the compositor to implement `wlr-gamma-control-unstable-v1` protocol.**
