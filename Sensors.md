@@ -1,18 +1,17 @@
 ## Sensors support
 
-Clightd supports both **Camera** and **ALS devices**.  
-Moreover, since Clightd 4.1, a **Custom** sensor has been added.  
-
-Clightd offers an unified API to use these sensors under [_/org/clightd/clightd/Sensor_](https://github.com/FedeDP/Clightd/wiki/Api#orgclightdclightdsensor): `Capture` and `IsAvailable`.
+Clightd supports various different sensors to capture ambient backlight.
+It offers an unified API to use these sensors under [_/org/clightd/clightd/Sensor_](https://github.com/FedeDP/Clightd/wiki/Api#orgclightdclightdsensor): `Capture` and `IsAvailable`.
 When using these methods, if no device is specified, first supported sensor found will be used.  
 Obviously, ALS devices have higher priority as they are less power hungry and offer better results.  
 This is the priority list:
 * ALS
 * YoctoLight
+* Pipewire (since Clightd 5.5)
 * Camera
-* Custom
+* Custom (since Clightd 4.1)
 
-API also offers specific paths for each sensor: _/org/clightd/clightd/Sensor/Als_, _/org/clightd/clightd/Sensor/YoctoLight_, _/org/clightd/clightd/Sensor/Camera_ and _/org/clightd/clightd/Sensor/Custom_ implement _org.clightd.clightd.Sensor_ interface, but only for chosen sensor type.
+API also offers specific paths for each sensor: _/org/clightd/clightd/Sensor/Als_, _/org/clightd/clightd/Sensor/YoctoLight_, _/org/clightd/clightd/Sensor/Pipewire_, _/org/clightd/clightd/Sensor/Camera_ and _/org/clightd/clightd/Sensor/Custom_ implement _org.clightd.clightd.Sensor_ interface, but only for chosen sensor type.
 
 ### Camera
 
@@ -26,6 +25,15 @@ To test it right away, issue:
 
 Note that Clightd forces a well-known initial camera settings that corresponds to webcam default values.  
 Users can override these settings through https://github.com/FedeDP/Clightd/wiki/Sensors#camera-1.
+
+### Pipewire
+
+Clightd 5.5 supports using Pipewire for camera frames captures.  
+The support is experimental, waiting for Pipewire to mature enough; that is why it is not built by default.  
+Give a look at [Pipewire wiki page](https://github.com/FedeDP/Clightd/wiki/Pipewire) for more informations.
+
+To test it right away, issue:  
+`busctl call org.clightd.clightd /org/clightd/clightd/Sensor/Pipewire org.clightd.clightd.Sensor Capture "sis" "" 5 ""`  
 
 ### ALS
 
@@ -73,6 +81,10 @@ Moreover, since Clightd 5.5, users are able to specify a cropping area, using `x
 `x=0.4-0.6,y=0.2-0.8` to capture 30% of central width, and 70% of central height.  
 Note that [0,0] origin is top left corner.  
 Basically, Clightd tries to use v4l2 [selection](https://www.kernel.org/doc/html/v4.12/media/uapi/v4l/vidioc-g-selection.html) or [crop](https://www.kernel.org/doc/html/v4.14/media/uapi/v4l/crop.html) APIs, if available; where those are not available, it will fallback at manually skipping pixels.
+
+### Pipewire
+
+**N/A**
 
 ### ALS/YoctoLight
 
