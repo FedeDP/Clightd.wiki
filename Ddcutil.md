@@ -17,7 +17,9 @@ When building with ddcutil support enabled, an /usr/lib/modules-load.d/i2c_cligh
 As noted [here](https://github.com/FedeDP/Clightd/issues/37), not all monitor expose same VCP feature code to manage backlight; thus, since Clightd 4.1, users are able to customize the code.
 By default, it is 0x10 and it should work in most cases.
 You can customize that through a shell env variable: `CLIGHTD_BL_VCP`.  
-Shipped [clightd systemd unit](https://github.com/FedeDP/Clightd/blob/master/Scripts/clightd.service#L10) already provides an `Environment` variable so that it is easy to update its value.
+Shipped [clightd systemd unit](https://github.com/FedeDP/Clightd/blob/master/Scripts/clightd.service#L10) already provides an `Environment` variable so that it is easy to update its value.  
+
+Moreover, since Clightd 5.5, you are also able to further customize VCP code for each external monitor, using `CLIGHTD_BL_VCP_$monId` env variable, where `$monId` is the monitor serial number as returned by Clightd [Backlight2](https://github.com/FedeDP/Clightd/wiki/Api#orgclightdclightdbacklight2) Get methods.
 
 ### Monitor hotplug
 
