@@ -39,7 +39,7 @@
 * ddcutil >= 0.9.5 (ddcutil_c_api.h)
 
 ### Needed only if built with Yoctolight sensor support:
-* libusb (libusb.h)
+* libusb1 (libusb.h)
 
 ## Runtime deps:
 * shared objects from build libraries
@@ -50,13 +50,13 @@
 Install needed dependencies;  
 **On Debian based distros:**
 
-    $ sudo apt install build-essential pkg-config cmake libsystemd-dev libxrandr-dev libxext-dev policykit-1 libpolkit-gobject-1-dev libjpeg-dev libusb-dev libwayland-dev libdrm-dev libddcutil-dev libdbus-1-dev libudev-dev
+    $ sudo apt install build-essential pkg-config cmake libsystemd-dev libxrandr-dev libxext-dev policykit-1 libpolkit-gobject-1-dev libjpeg-dev libusb-dev libwayland-dev libdrm-dev libddcutil-dev libusb-1.0-0-dev libudev-dev
 
 If `libddcutil-dev` is missing, you need to manually build and install it from source to support external monitors.
 
 **On Fedora:**
 
-    $ sudo dnf install @development-tools cmake systemd-devel libXrandr-devel libXext-devel polkit-devel libjpeg-turbo-devel libusb-devel wayland-devel libdrm-devel ddcutil-lib dbus-devel
+    $ sudo dnf install @development-tools cmake systemd-devel libXrandr-devel libXext-devel polkit-devel libjpeg-turbo-devel libusb1-devel wayland-devel libdrm-devel ddcutil-lib dbus-devel
 
 On **OpenSuse**:
 
