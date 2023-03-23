@@ -4,11 +4,12 @@
 * ENABLE_DDC=1 (to enable [ddcutil](https://github.com/FedeDP/Clightd/wiki/Ddcutil) support)
 * ENABLE_SCREEN=1 (to enable screen emitted backlight computation support, X only)
 * ENABLE_YOCTOLIGHT=1 (to enable [YoctoLight](https://github.com/FedeDP/Clightd/wiki/Sensors#yoctolight) ALS devices support)
+* ENABLE_PIPEWIRE=1 (to enable Pipewire camera sensor). **Technical preview.**
 
 ## Build deps
-* libsystemd >= 221 (systemd/sd-bus.h) or elogind (elogind/sd-bus.h)
-* libudev or libeudev (libudev.h)
-* [libmodule >= 5.0.0](https://github.com/FedeDP/libmodule) (module/module_easy.h, module/modules_easy.h, module/map.h)
+* libsystemd >= 221 or elogind
+* libudev or libeudev
+* [libmodule 5.x](https://github.com/FedeDP/libmodule) (module/module_easy.h, module/modules_easy.h, module/map.h)
 * libjpeg-turbo (jpeglib.h)
 * polkit-gobject-1
 * dbus-1 (needed to let pkg-config find SESSION_BUS_DIR variable)
@@ -17,35 +18,40 @@
 * pkg-config
 
 ### Needed only if built with gamma support:
-* libxrandr (X11/extensions/Xrandr.h)
-* libx11 (X11/Xlib.h)
-* libwayland (wayland-client.h)
-* libdrm (xf86drm.h, xf86drmMode.h)
+* libxrandr
+* libx11
+* libwayland
+* libdrm
 * wayland-scanner
 
 ### Needed only if built with dpms support:
-* libxext (X11/extensions/Xext.h)
-* libx11 (X11/Xlib.h)
-* libwayland (wayland-client.h)
-* libdrm (xf86drm.h, xf86drmMode.h)
+* libxext
+* libx11
+* libwayland
+* libdrm
 * wayland-scanner
 
 ### Needed only if built with screen support:
-* libx11 (X11/Xlib.h)
-* libwayland (wayland-client.h)
+* libx11
+* libwayland
 * wayland-scanner
 
 ### Needed only if built with ddcutil support:
-* ddcutil >= 0.9.5 (ddcutil_c_api.h)
+* ddcutil >= 0.9.5
 
 ### Needed only if built with Yoctolight sensor support:
-* libusb1 (libusb.h)
+* libusb1
+
+### Needed only if built with Pipewire sensor support:
+* libpipewire-0.3
 
 ## Runtime deps:
 * shared objects from build libraries
 * polkit
 
 ## Build instructions:
+
+> **NOTE:** Clightd is NOT API-compatible with libmodule master. Please use latest 5.x tag!
 
 Install needed dependencies;  
 **On Debian based distros:**
