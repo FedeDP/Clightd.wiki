@@ -17,7 +17,7 @@ The API is the same for any of those plugins; but first 2 input parameters ("ss"
 * $WAYLAND_DISPLAY (defaults to "wayland-0")
 * $XDG_RUNTIME_DIR (defaults to caller "/run/user/$uid")
 
-**Support on wayland requires the compositor to implement `wlr-screencopy-unstable-v1` protocol.**
+**Support on wayland requires the compositor to implement [`wlr-screencopy-unstable-v1`](https://wayland.app/protocols/wlr-screencopy-unstable-v1) protocol.**
 
 ### Fb
 
