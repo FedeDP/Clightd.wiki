@@ -20,7 +20,7 @@ The API is the same for any of those plugins; but first 2 input parameters ("ss"
 * $XDG_RUNTIME_DIR (defaults to caller "/run/user/$uid")
 
 _On Wayland, Gamma smooth transitions are not supported._  
-**Support on wayland requires the compositor to implement `wlr-gamma-control-unstable-v1` protocol.**
+**Support on wayland requires the compositor to implement [`wlr-gamma-control-unstable-v1`](https://wayland.app/protocols/wlr-gamma-control-unstable-v1) protocol.**
 
 ### Drm
 
