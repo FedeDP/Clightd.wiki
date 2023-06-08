@@ -8,7 +8,7 @@ Clightd offers a bus interface at org.clightd.clightd that is splitted into vari
 |-|:-:|-|:-:|-|
 | Version | s | <ul><li>Clightd version</li></ul> | | ✔ |
 
-## /org/clightd/clightd/Backlight
+## /org/clightd/clightd/[Backlight](https://github.com/FedeDP/Clightd/wiki/Backlight)
 
 Note that this is the old version of the Backlight API, that now just acts as a router for the new [Backlight2](https://github.com/FedeDP/Clightd/wiki/Api#orgclightdclightdbacklight2) API.
 
@@ -52,7 +52,7 @@ VCP version:         2.1
 |-|:-:|-|
 | Changed | sd | <ul><li>Backlight interface</li><li>New backlight level</li></ul> |
 
-## /org/clightd/clightd/Backlight2
+## /org/clightd/clightd/[Backlight2](https://github.com/FedeDP/Clightd/wiki/Backlight)
 
 New version for Backlight interface; it has a main object path that acts as router to any screen (both internal and external) it found; moreover each screen has its own object path.  
 
