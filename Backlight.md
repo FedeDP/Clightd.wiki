@@ -1,6 +1,6 @@
 ## Backlight
 
-Backlight setting module is pretty customizable, and support:
+Backlight setting module is pretty customizable, and supports:
 * Sysfs
 * DDC 
 * emulated
